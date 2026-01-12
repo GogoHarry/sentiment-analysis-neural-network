@@ -1,5 +1,9 @@
 # **Sentiment Analysis with Neural Networks**
 
+
+![overview image](images/overview_image.png)
+
+
 ## **Project Overview**
 
 This project implements an end-to-end **Sentiment Analysis system using a Neural Network** to classify customer reviews as **Positive** or **Negative**. Leveraging Natural Language Processing (NLP) and deep learning techniques, the model analyzes unstructured text data to extract meaningful sentiment insights from real-world e-commerce reviews.
